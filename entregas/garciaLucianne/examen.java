@@ -1,7 +1,8 @@
-public class Examen {
+    import jva.util.Scanner;
+    public class Examen {
 
     public static void main(String[] args) {
-
+        Scanner scanner = new Scanner(System.in);
         String[] mosaicos = {" . ", "[#]", "~~~", "^Y^"};
         String[] materiales = {"suelo", "pared", "agua", "árbol"};
         String cursor = "<0>";
@@ -15,11 +16,18 @@ public class Examen {
         boolean estaJugardo = true;
 
        do { 
-           mundo();
-           
+           mundo(mosaicos,filas, columnas);
+
+           System.out.println("Material");
+            int eleccionMateria=scanner.nextLine();
+
+            limpiarPantalla();
+            
        } while (!estaJugando);
 
     }
+
+
 
     static void mundo(String[] mosaicos, int fila, int columna) {
              for (int i = 0; i < filas; i++) {
