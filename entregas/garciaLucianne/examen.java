@@ -16,15 +16,16 @@ public class Examen {
 
        do { 
            mundo();
+           
        } while (!estaJugando);
 
     }
 
     static void mundo(String[] mosaicos, int fila, int columna) {
              for (int i = 0; i < filas; i++) {
-            System.out.println(mosaicos[0]);
+            System.out.print(mosaicos[0]);
             for (int j = 1; i < columnas; i++) {
-                System.out.println(mosaicos[0]);
+                System.out.print(mosaicos[0]);
 
             }
 
